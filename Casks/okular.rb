@@ -1,9 +1,9 @@
 cask "okular" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "master-8335"
-  sha256 arm:   "b422a89c0cd97346b94a23a56aece6ef6fc33582f335f0d5eef3358263256694",
-         intel: "e388016ea50a029c7dec2d7ee7c3e27c87abbb488d920f512ed5f901b0c988c0"
+  version "master-8348"
+  sha256 arm:   "4bad97a20bf6a979bbf531e88f0127a1e23abb5e5e4b3ab354a712e7ebe73d48",
+         intel: "cc552bbe75e841f69f3b5b21295127d9c5ecd752655bf2d408e2bb7e26631808"
 
   url "https://cdn.kde.org/ci-builds/graphics/okular/master/macos-#{arch}/okular-#{version}-macos-clang-#{arch}.dmg"
   name "KDE Connect"
