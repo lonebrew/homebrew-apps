@@ -2,9 +2,9 @@ cask "plexo" do
   arch arm:   "arm",
        intel: "x"
 
-  version "1.0.0-rc.15"
-  sha256 arm:   "3e05a6ada7e50bf401472c0dbf14a48a709404d36a4b8bf8572ea88a3e57e64d",
-         intel: "1e02f606efbf0ba1b81bc55d0e48599bec39ba44a5734d9c17d07db46b0453ed"
+  version "1.0.0"
+  sha256 arm:   "c44ecbff55d6b6b905cda09320b1f8559a0016e976ef9a69d05f10174b2674ba",
+         intel: "6dd30d7804c6120b63c28eed750f634e15dd4720123b781d78d7391b19f01099"
 
   url "https://github.com/anmolkapil/plexo/releases/download/v#{version}/plexo-#{version}-#{arch}64.dmg"
   name "Plexo"
